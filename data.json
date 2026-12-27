@@ -1,31 +1,31 @@
 {
   "meta": {
-    "day": 5,
+    "day": 6,
     "duration": 60,
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "start": "2026-12-22",
     "fx": 5.0689,
-    "fx_date": "2026-12-26",
-    "fx_source": "2026-12-26 open.er-api.com（自动抓取）",
+    "fx_date": "2026-12-27",
+    "fx_source": "2026-12-27 open.er-api.com（自动抓取）",
     "currency": "CNY",
     "target": 10000,
     "product_count": 120,
     "cat_count": 6,
-    "generated": "2026-12-26 09:44"
+    "generated": "2026-12-27 09:44"
   },
   "kpi": {
     "platform_gmv": 9683978.24,
     "platform_profit_pool": 3119037.74,
     "platform_units": 171523.31,
-    "shop_gmv": 2306.1,
-    "shop_net": 742.75,
-    "shop_units": 40.8,
+    "shop_gmv": 2422.64,
+    "shop_net": 780.29,
+    "shop_units": 42.9,
     "platform_cum_gmv": 19260419.82,
     "platform_cum_profit": 6176630.92,
-    "shop_cum_gmv": 6706.37,
-    "shop_cum_net": 2091.87,
-    "capture": 0.00023814,
-    "capture_pct": 0.0238,
+    "shop_cum_gmv": 9129.01,
+    "shop_cum_net": 2872.16,
+    "capture": 0.00025017,
+    "capture_pct": 0.025,
     "shop_gmv_share_pct": 0.012785,
     "sample_share_pct": 3.7514,
     "baseline_monthly_gmv": 7701286981.09,
@@ -255,7 +255,7 @@
       "PT19",
       "PT20"
     ],
-    "runrate": 15689.02,
+    "runrate": 17232.96,
     "gap": 0.0
   },
   "daily": [
@@ -286,6 +286,13 @@
       "gmv_cny": 2306.1,
       "gross_profit_cny": 1660.39,
       "net_profit_cny": 742.75
+    },
+    {
+      "date": "2026-12-27",
+      "units": 42.9,
+      "gmv_cny": 2422.64,
+      "gross_profit_cny": 1744.3,
+      "net_profit_cny": 780.29
     }
   ],
   "platformDaily": [
@@ -8060,7 +8067,7 @@
   },
   "signals": [
     {
-      "text": "**自动更新日志（2026-12-26 09:44 UTC+8）**：汇率 1 CNY = 5.0689 THB（open.er-api.com（自动抓取））。 FindNiche 泰国家居 页面可达：Top 100 Home Supplies TikTok products in Thailand (2026) - FindNiche（https://findniche.com/tiktok/trending-home-supplies-products-th）；FindNiche 泰国饰品 页面可达：Top 100 Jewelry Accessories &amp; Derivatives TikTok products in Thailand (2026)（https://findniche.com/tiktok/trending-jewelry-accessories-and-derivatives-products-th）",
+      "text": "**自动更新日志（2026-12-27 09:44 UTC+8）**：汇率 1 CNY = 5.0689 THB（open.er-api.com（自动抓取））。 FindNiche 泰国家居 页面可达：Top 100 Home Supplies TikTok products in Thailand (2026) - FindNiche（https://findniche.com/tiktok/trending-home-supplies-products-th）；FindNiche 泰国饰品 页面可达：Top 100 Jewelry Accessories &amp; Derivatives TikTok products in Thailand (2026)（https://findniche.com/tiktok/trending-jewelry-accessories-and-derivatives-products-th）",
       "confidence": "high/官方"
     },
     {
