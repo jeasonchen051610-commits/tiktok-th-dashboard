@@ -755,6 +755,11 @@ function getStats(arr){
     shopUnits += p.shop_cum_units;
     shopGmv += p.shop_cum_units * p.sim_price_cny;
   });
+    const fxFactor = (M.fx && sim.fx) ? (M.fx / sim.fx) : 1;
+  const dailyCum = DATA.daily.reduce((s, d) => s + Number(d.net_profit_cny || 0), 0);
+  const dailyUnits = DATA.daily.reduce((s, d) => s + Number(d.units || 0), 0);
+  if (!isSimModified() && dailyCum > 0) shopCum = dailyCum * fxFactor;
+  if (!isSimModified() && dailyUnits > 0) shopUnits = dailyUnits;
   const days = Math.max(DATA.daily.length, 1);
   const runrate = (shopCum / days) * 30;
   const gap = Math.max(M.target - runrate, 0);
