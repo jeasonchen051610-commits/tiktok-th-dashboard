@@ -1,32 +1,32 @@
 {
   "meta": {
-    "day": 11,
+    "day": 12,
     "duration": 60,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "start": "2026-12-22",
     "fx": 5.0949,
-    "fx_date": "2027-01-01",
-    "fx_source": "2027-01-01 open.er-api.com（自动抓取）",
+    "fx_date": "2027-01-02",
+    "fx_source": "2027-01-02 open.er-api.com（自动抓取）",
     "currency": "CNY",
     "target": 10000,
     "product_count": 120,
     "cat_count": 6,
-    "generated": "2027-01-01 09:53"
+    "generated": "2027-01-02 09:44"
   },
   "kpi": {
     "platform_gmv": 9634559.52,
     "platform_profit_pool": 3090800.47,
     "platform_units": 171523.31,
-    "shop_gmv": 2215.4,
-    "shop_net": 641.43,
-    "shop_units": 42.0,
+    "shop_gmv": 2314.13,
+    "shop_net": 676.63,
+    "shop_units": 45.0,
     "platform_cum_gmv": 19260419.82,
     "platform_cum_profit": 6176630.92,
-    "shop_cum_gmv": 17490.94,
-    "shop_cum_net": 4966.39,
-    "capture": 0.00031034,
-    "capture_pct": 0.031,
-    "shop_gmv_share_pct": 0.022994,
+    "shop_cum_gmv": 19805.07,
+    "shop_cum_net": 5643.02,
+    "capture": 0.00032237,
+    "capture_pct": 0.0322,
+    "shop_gmv_share_pct": 0.024019,
     "sample_share_pct": 3.7514,
     "baseline_monthly_gmv": 7701286981.09,
     "platform_30d_pool": 92724014.07,
@@ -255,7 +255,7 @@
       "PT19",
       "PT20"
     ],
-    "runrate": 13544.7,
+    "runrate": 14107.55,
     "gap": 0.0
   },
   "daily": [
@@ -335,6 +335,13 @@
       "gmv_cny": 2215.4,
       "gross_profit_cny": 1600.13,
       "net_profit_cny": 641.43
+    },
+    {
+      "date": "2027-01-02",
+      "units": 45.0,
+      "gmv_cny": 2314.13,
+      "gross_profit_cny": 1676.82,
+      "net_profit_cny": 676.63
     }
   ],
   "platformDaily": [
@@ -1870,8 +1877,8 @@
       "reason": "时尚配饰赛道实证品：FindNiche 时尚配饰 TOP100 第3名（泰铢商品）。1688 义乌/诸暨货源 2.75–5.09 元、MOQ=1、普遍支持一件代发；无 FDA/TISI 要求；轻小不易破损、退货争议少。",
       "platform_pool_cny": 3911.76,
       "platform_cum_profit": 7796.5,
-      "shop_cum_profit": 10.78,
-      "shop_cum_units": 22.0,
+      "shop_cum_profit": 12.25,
+      "shop_cum_units": 25.0,
       "last7_profit": [
         0.97,
         0.97
@@ -1932,8 +1939,8 @@
       "reason": "时尚配饰赛道实证品：蔚云出海 泰国时尚配饰月报（30 天销量）。1688 义乌/诸暨货源 2.75–5.09 元、MOQ=1、普遍支持一件代发；无 FDA/TISI 要求；轻小不易破损、退货争议少。",
       "platform_pool_cny": 8952.4,
       "platform_cum_profit": 17887.34,
-      "shop_cum_profit": 0.0,
-      "shop_cum_units": 0.0,
+      "shop_cum_profit": 5.75,
+      "shop_cum_units": 1.0,
       "last7_profit": [
         0.0,
         0.0
@@ -2848,8 +2855,8 @@
       "reason": "家居收纳小件赛道实证品：FindNiche 泰国家居用品 TOP100 第3名 / 总榜第10名。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 793687.74,
       "platform_cum_profit": 1586421.4,
-      "shop_cum_profit": 2139.64,
-      "shop_cum_units": 44.0,
+      "shop_cum_profit": 2382.78,
+      "shop_cum_units": 49.0,
       "last7_profit": [
         145.8,
         145.8
@@ -2908,8 +2915,8 @@
       "reason": "家居收纳小件赛道实证品：FindNiche 泰国家居用品 TOP100 第9名。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 7681.99,
       "platform_cum_profit": 15319.82,
-      "shop_cum_profit": 24.42,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 26.64,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         2.22,
         2.22
@@ -2970,8 +2977,8 @@
       "reason": "家居收纳小件赛道实证品：FindNiche 泰国家居用品 TOP100 第10名。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 2966.33,
       "platform_cum_profit": 5916.28,
-      "shop_cum_profit": 12.1,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 13.2,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         1.1,
         1.1
@@ -3032,8 +3039,8 @@
       "reason": "家居收纳小件赛道实证品：FindNiche 泰国家居用品 TOP100 第2名 / 总榜第3名。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": -350838.04,
       "platform_cum_profit": -702023.94,
-      "shop_cum_profit": -971.03,
-      "shop_cum_units": 124.0,
+      "shop_cum_profit": -1080.66,
+      "shop_cum_units": 138.0,
       "last7_profit": [
         -54.84,
         -62.68
@@ -3093,8 +3100,8 @@
       "reason": "家居收纳小件赛道候选：与实证爆款 HM01 同款打法，฿559.5 落在最优价带。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 147944.42,
       "platform_cum_profit": 295700.62,
-      "shop_cum_profit": 474.65,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 517.8,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         43.12,
         43.12
@@ -3154,8 +3161,8 @@
       "reason": "家居收纳小件赛道候选：标准化程度高、无季节性、履约率>90%。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 117274.44,
       "platform_cum_profit": 234392.74,
-      "shop_cum_profit": 392.15,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 427.8,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         35.63,
         35.63
@@ -3215,8 +3222,8 @@
       "reason": "家居收纳小件赛道候选：布艺轻于塑料，避开食品接触塑料 TISI。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 127342.29,
       "platform_cum_profit": 254506.88,
-      "shop_cum_profit": 444.73,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 485.16,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         40.4,
         40.4
@@ -3276,8 +3283,8 @@
       "reason": "家居收纳小件赛道候选：实证爆款 HM03 的组合装升级版。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 118794.36,
       "platform_cum_profit": 237434.52,
-      "shop_cum_profit": 434.06,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 473.52,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         39.43,
         39.43
@@ -3337,8 +3344,8 @@
       "reason": "家居收纳小件赛道候选：轻小件、售后少。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 70442.43,
       "platform_cum_profit": 140796.2,
-      "shop_cum_profit": 269.83,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 294.36,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         0.0,
         24.52
@@ -3398,8 +3405,8 @@
       "reason": "家居收纳小件赛道候选：与 HM01 同类，非电器非龙头（龙头属限售）。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 101182.75,
       "platform_cum_profit": 202233.2,
-      "shop_cum_profit": 407.33,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": 444.36,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         0.0,
         0.0
@@ -3458,8 +3465,8 @@
       "reason": "家居收纳小件赛道候选：普货、无争议。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 75083.18,
       "platform_cum_profit": 150070.1,
-      "shop_cum_profit": 289.6,
-      "shop_cum_units": 10.0,
+      "shop_cum_profit": 318.56,
+      "shop_cum_units": 11.0,
       "last7_profit": [
         28.94,
         28.94
@@ -3519,8 +3526,8 @@
       "reason": "家居收纳小件赛道候选：轻软不易破损。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 77730.42,
       "platform_cum_profit": 155362.0,
-      "shop_cum_profit": 285.12,
-      "shop_cum_units": 9.0,
+      "shop_cum_profit": 316.8,
+      "shop_cum_units": 10.0,
       "last7_profit": [
         0.0,
         31.66
@@ -3580,8 +3587,8 @@
       "reason": "家居收纳小件赛道候选：小件标准化。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 52388.46,
       "platform_cum_profit": 104712.2,
-      "shop_cum_profit": 181.12,
-      "shop_cum_units": 8.0,
+      "shop_cum_profit": 203.76,
+      "shop_cum_units": 9.0,
       "last7_profit": [
         0.0,
         0.0
@@ -3641,8 +3648,8 @@
       "reason": "家居收纳小件赛道候选：实证爆款 HM02 同款，控制重量到 95g。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 32029.21,
       "platform_cum_profit": 64014.52,
-      "shop_cum_profit": 103.11,
-      "shop_cum_units": 7.0,
+      "shop_cum_profit": 117.84,
+      "shop_cum_units": 8.0,
       "last7_profit": [
         0.0,
         0.0
@@ -3702,8 +3709,8 @@
       "reason": "家居收纳小件赛道候选：布艺，非塑料食品接触。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 67879.47,
       "platform_cum_profit": 135669.12,
-      "shop_cum_profit": 200.04,
-      "shop_cum_units": 6.0,
+      "shop_cum_profit": 233.38,
+      "shop_cum_units": 7.0,
       "last7_profit": [
         0.0,
         33.32
@@ -3763,8 +3770,8 @@
       "reason": "家居收纳小件赛道候选：避开美妆电器（TISI/限售）。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 85767.41,
       "platform_cum_profit": 171417.66,
-      "shop_cum_profit": 180.92,
-      "shop_cum_units": 4.0,
+      "shop_cum_profit": 226.15,
+      "shop_cum_units": 5.0,
       "last7_profit": [
         0.0,
         0.0
@@ -3824,8 +3831,8 @@
       "reason": "家居收纳小件赛道候选：极轻小件。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 25084.71,
       "platform_cum_profit": 50137.26,
-      "shop_cum_profit": 42.84,
-      "shop_cum_units": 3.0,
+      "shop_cum_profit": 57.12,
+      "shop_cum_units": 4.0,
       "last7_profit": [
         0.0,
         0.0
@@ -3885,8 +3892,8 @@
       "reason": "家居收纳小件赛道候选：非食品接触用途，避开 TISI 食品接触塑料。1688 履约率普遍 >90%，标准化程度高、售后少，用户买回去基本不退；轻小件直邮运费 0.4 THB/10g，几乎不影响定价。",
       "platform_pool_cny": 73563.99,
       "platform_cum_profit": 147021.7,
-      "shop_cum_profit": 45.47,
-      "shop_cum_units": 1.0,
+      "shop_cum_profit": 90.94,
+      "shop_cum_units": 2.0,
       "last7_profit": [
         0.0,
         0.0
@@ -4067,8 +4074,8 @@
       "reason": "厨房小工具赛道实证品：FindNiche 泰国厨具 TOP100 第5名。公模标准化、1688 货源密集、不易产生尺码/色差争议；硅胶/不锈钢/木质工具走普货专线，无认证负担。",
       "platform_pool_cny": -30849.3,
       "platform_cum_profit": -61705.94,
-      "shop_cum_profit": -35.72,
-      "shop_cum_units": 2.0,
+      "shop_cum_profit": -53.58,
+      "shop_cum_units": 3.0,
       "last7_profit": [
         0.0,
         0.0
@@ -4249,8 +4256,8 @@
       "reason": "厨房小工具赛道实证品：FindNiche 泰国厨具 TOP100 第3名。公模标准化、1688 货源密集、不易产生尺码/色差争议；硅胶/不锈钢/木质工具走普货专线，无认证负担。",
       "platform_pool_cny": -8386.31,
       "platform_cum_profit": -16791.66,
-      "shop_cum_profit": -28.71,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": -31.32,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         0.0,
         -2.61
@@ -6509,8 +6516,8 @@
       "reason": "宠物非入口用品赛道实证品：FindNiche 泰国宠物用品 TOP100 第3名。1688 临沂/平湖产业带货源，客单 20–50 元，退货率普遍低于 5%；玩具、牵引绳、折叠食盆、猫抓板、粘毛器走普货。",
       "platform_pool_cny": -10121.37,
       "platform_cum_profit": -20242.84,
-      "shop_cum_profit": -41.69,
-      "shop_cum_units": 11.0,
+      "shop_cum_profit": -45.48,
+      "shop_cum_units": 12.0,
       "last7_profit": [
         0.0,
         0.0
@@ -6633,8 +6640,8 @@
       "reason": "宠物非入口用品赛道候选：实证爆款 PT01/PT02 的组合装升级，把 ฿8 拉到 ฿429。1688 临沂/平湖产业带货源，客单 20–50 元，退货率普遍低于 5%；玩具、牵引绳、折叠食盆、猫抓板、粘毛器走普货。",
       "platform_pool_cny": 58751.57,
       "platform_cum_profit": 117427.08,
-      "shop_cum_profit": 68.54,
-      "shop_cum_units": 2.0,
+      "shop_cum_profit": 102.81,
+      "shop_cum_units": 3.0,
       "last7_profit": [
         0.0,
         0.0
@@ -6694,8 +6701,8 @@
       "reason": "宠物非入口用品赛道候选：1688 一件代发指南点名品类，退货率<5%。1688 临沂/平湖产业带货源，客单 20–50 元，退货率普遍低于 5%；玩具、牵引绳、折叠食盆、猫抓板、粘毛器走普货。",
       "platform_pool_cny": 61196.51,
       "platform_cum_profit": 122312.76,
-      "shop_cum_profit": 37.03,
-      "shop_cum_units": 1.0,
+      "shop_cum_profit": 74.06,
+      "shop_cum_units": 2.0,
       "last7_profit": [
         0.0,
         0.0
@@ -6754,8 +6761,8 @@
       "reason": "宠物非入口用品赛道候选：注意：食品接触塑料强制项，选硅胶非容器类需核查。1688 临沂/平湖产业带货源，客单 20–50 元，退货率普遍低于 5%；玩具、牵引绳、折叠食盆、猫抓板、粘毛器走普货。",
       "platform_pool_cny": 46055.15,
       "platform_cum_profit": 92051.26,
-      "shop_cum_profit": 0.0,
-      "shop_cum_units": 0.0,
+      "shop_cum_profit": 28.96,
+      "shop_cum_units": 1.0,
       "last7_profit": [
         0.0,
         0.0
@@ -7686,27 +7693,27 @@
       "name": "家居收纳小件",
       "n": 20,
       "platform_profit_cny": 3426928.7400000007,
-      "shop_profit_cny": 4956.1,
+      "shop_profit_cny": 5549.51,
       "platform_units": 210811.44,
-      "shop_units": 304.0,
+      "shop_units": 339.0,
       "platform_daily_profit_cny": 1714975.94
     },
     {
       "name": "宠物非入口用品",
       "n": 20,
       "platform_profit_cny": 1370826.5000000002,
-      "shop_profit_cny": 63.88,
+      "shop_profit_cny": 160.35,
       "platform_units": 50254.3,
-      "shop_units": 14.0,
+      "shop_units": 18.0,
       "platform_daily_profit_cny": 685872.88
     },
     {
       "name": "厨房小工具",
       "n": 20,
       "platform_profit_cny": 804776.8000000003,
-      "shop_profit_cny": -64.43,
+      "shop_profit_cny": -84.9,
       "platform_units": 42737.16,
-      "shop_units": 13.0,
+      "shop_units": 15.0,
       "platform_daily_profit_cny": 402704.86
     },
     {
@@ -7731,9 +7738,9 @@
       "name": "时尚配饰",
       "n": 20,
       "platform_profit_cny": 63627.880000000005,
-      "shop_profit_cny": 10.78,
+      "shop_profit_cny": 18.0,
       "platform_units": 21758.559999999998,
-      "shop_units": 22.0,
+      "shop_units": 26.0,
       "platform_daily_profit_cny": 31849.64
     }
   ],
@@ -8109,7 +8116,7 @@
   },
   "signals": [
     {
-      "text": "**自动更新日志（2027-01-01 09:53 UTC+8）**：汇率 1 CNY = 5.0949 THB（open.er-api.com（自动抓取））；本店口径为单品取整保守估算。 FindNiche 泰国家居 页面可达：Top 100 Home Supplies TikTok products in Thailand (2027) - FindNiche（https://findniche.com/tiktok/trending-home-supplies-products-th）；FindNiche 泰国饰品 页面可达：Top 100 Jewelry Accessories &amp; Derivatives TikTok products in Thailand (2027)（https://findniche.com/tiktok/trending-jewelry-accessories-and-derivatives-products-th）",
+      "text": "**自动更新日志（2027-01-02 09:44 UTC+8）**：汇率 1 CNY = 5.0949 THB（open.er-api.com（自动抓取））；本店口径为单品取整保守估算。 FindNiche 泰国家居 页面可达：Top 100 Home Supplies TikTok products in Thailand (2027) - FindNiche（https://findniche.com/tiktok/trending-home-supplies-products-th）；FindNiche 泰国饰品 页面可达：Top 100 Jewelry Accessories &amp; Derivatives TikTok products in Thailand (2027)（https://findniche.com/tiktok/trending-jewelry-accessories-and-derivatives-products-th）",
       "confidence": "high/官方"
     },
     {
